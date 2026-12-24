@@ -30,7 +30,7 @@ cd Polyglot
 npm install
 
 # Set up environment variables (.env file)
-DB_MYSQL_URL=mysql://uihy064kjgavg2vo:mTUMFnKJqXlI2XT2h2YY@bp3w3fub1kacrjnoqgqc-mysql.services.clever-cloud.com:3306/bp3w3fub1kacrjnoqgqc
+DB_MYSQL_URL=mysql://USER:PASSWORD@HOST:3306/DB_NAME
 DB_MONGO_URL=mongodb://localhost:27017/my_database   #Not using at prosent
 
 # Start the development server
